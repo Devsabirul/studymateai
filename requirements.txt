@@ -10,3 +10,6 @@ langgraph
 faiss-cpu
 pypdf
 beautifulsoup4
+python-pptx 
+pillow 
+requests
